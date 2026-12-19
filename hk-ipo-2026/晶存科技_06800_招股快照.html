@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>港股新股看板已迁移</title></head>
+<body><main><h1>港股新股看板已迁移</h1><p><a id="new-site" href="https://ipo.dingdongworld.app/%E6%99%B6%E5%AD%98%E7%A7%91%E6%8A%80_06800_%E6%8B%9B%E8%82%A1%E5%BF%AB%E7%85%A7.html">打开新站</a></p></main>
+<script>
+const link = document.querySelector('#new-site');
+const destination = new URL(link.href);
+destination.search = location.search;
+destination.hash = location.hash;
+link.href = destination.href;
+location.replace(destination.href);
+</script></body></html>
