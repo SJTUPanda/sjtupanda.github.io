@@ -1,0 +1,4 @@
+# Automated crawling of the Hong Kong IPO report is prohibited.
+User-agent: *
+Disallow: /hk-ipo-2026$
+Disallow: /hk-ipo-2026/
